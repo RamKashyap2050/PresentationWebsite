@@ -236,6 +236,10 @@
   margin-top: 14px;
 }
 
+.talk-cards:has(> :nth-child(3):last-child) > :nth-child(3) {
+  grid-column: 1 / -1;
+}
+
 .talk-card {
   background: rgba(18, 28, 60, 0.68);
   border: 1px solid rgba(148, 173, 224, 0.22);
@@ -739,6 +743,75 @@
   color: var(--talk-teal-soft);
 }
 
+.talk-mini-btn.is-on-amber {
+  border-color: var(--talk-amber);
+  background: rgba(242, 177, 52, 0.22);
+  color: var(--talk-amber-soft);
+}
+
+.talk-control-label {
+  font-family: var(--talk-font-head);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--talk-muted);
+  margin-bottom: 8px;
+}
+
+.talk-control-row-split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.talk-pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.talk-patient-card {
+  margin-top: 12px;
+  padding: 11px 13px;
+  border-radius: 11px;
+  background: rgba(6, 11, 28, 0.72);
+  border: 1px solid rgba(148, 173, 224, 0.22);
+}
+
+.talk-patient-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 14.5px;
+  color: var(--talk-muted);
+  margin-bottom: 8px;
+}
+
+.talk-patient-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px 10px;
+  font-size: 14.5px;
+  color: #b7c7e8;
+}
+
+.talk-patient-grid strong {
+  color: #f8fbff;
+  font-family: var(--talk-font-mono);
+}
+
+.talk-eda-note {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.45;
+  color: #d2e0f9;
+}
+
 /* Speaker Notes Drawer */
 .talk-notes {
   margin-top: 18px;
@@ -960,6 +1033,10 @@
   .talk-cards,
   .talk-split-notes {
     grid-template-columns: 1fr;
+  }
+
+  .talk-patient-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .talk-ticks {

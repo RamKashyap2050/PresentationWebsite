@@ -9,7 +9,7 @@ export default defineConfig({
     apply: 'serve',
   },
   build: {
-    chunkSizeWarningLimit: 1200,
+    chunkSizeWarningLimit: 1600,
   },
   plugins: [
     react(),
