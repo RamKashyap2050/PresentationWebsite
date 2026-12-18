@@ -728,9 +728,9 @@ def predict(p: Patient):
     title: 'Questions?',
     subtitle: 'Ram Kashyap — Author of the manuscript "From Decisions to Deployment: The Full Journey of AI and Data Science".',
     contact: [
-      { label: 'Email', value: 'ram.kashyap@example.com (placeholder)' },
-      { label: 'LinkedIn', value: 'linkedin.com/in/ram-kashyap (placeholder)' },
-      { label: 'GitHub', value: 'github.com/ram-kashyap (placeholder)' },
+      { label: 'Email', value: 'ramkashyap2050@gmail.com' },
+      { label: 'LinkedIn', value: 'linkedin.com/in/ram-kashyap-280112b9' },
+      { label: 'GitHub', value: 'https://github.com/RamKashyap2050' },
     ],
     chips: ['Press N for notes', 'Press F for calm mode', 'Use ← / → or click ticks to revisit any slide'],
     bounds: [9, 7, 7],
